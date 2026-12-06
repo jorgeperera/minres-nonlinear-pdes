@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
   "title": "minres-nonlinear-pdes: residual minimization in discrete dual norms for linear and nonlinear PDEs",
-  "description": "<p>Tutorials (Jupyter notebooks) and a reusable solver for residual minimization in discrete dual norms (MinRes) applied to linear and nonlinear partial differential equations, with test spaces that may be Hilbert or Banach spaces. The guiding example is the p-Laplacian. The code reproduces the numerical experiments of the article <em>A Residual Minimization Approach for Nonlinear Partial Differential Equations Set in Banach Spaces</em> (I. Muga, J. Perera, S. Rojas and R. Ruiz-Baier, arXiv:2604.00341). Implemented with NGSolve.</p>",
+  "description": "<p>Tutorials (Jupyter notebooks) and a reusable solver for residual minimization in discrete dual norms (MinRes) applied to linear and nonlinear partial differential equations, with test spaces that may be Hilbert or Banach spaces. The guiding example is the p-Laplacian. The code reproduces the numerical experiments of the article <em>A Residual Minimization Approach for Nonlinear Partial Differential Equations Set in Banach Spaces</em> (I. Muga, J. Perera, S. Rojas and R. Ruiz-Baier, arXiv:2604.00341). Implemented with NGSolve and FEniCSx. The NGSolve code is based on the original codes written by J. Perera for the article, and it was reorganized and documented with the help of Claude (Anthropic). The FEniCSx version was translated from the NGSolve version with the help of Claude and checked against its results.</p>",
   "creators": [
     {
       "name": "Perera O., Jorge L.",
@@ -34,7 +34,8 @@
     "nonlinear PDEs",
     "p-Laplacian",
     "finite element method",
-    "NGSolve"
+    "NGSolve",
+    "FEniCSx"
   ],
   "related_identifiers": [
     {

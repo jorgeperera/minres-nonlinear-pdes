@@ -86,7 +86,7 @@ If you use this repository, please cite the article that introduces the method:
 
 > I. Muga, J. Perera, S. Rojas and R. Ruiz-Baier. *A Residual Minimization Approach for Nonlinear Partial Differential Equations Set in Banach Spaces.* arXiv:2604.00341, 2026.
 
-The code was written by J. Perera. The method it implements was developed together with I. Muga, S. Rojas and R. Ruiz-Baier in that article.
+The NGSolve code is based on the original codes written by J. Perera for the article, and it was reorganized and documented with the help of Claude (Anthropic). The FEniCSx version was translated from the NGSolve version with the help of Claude and checked against its results. The method that both versions implement was developed together with I. Muga, S. Rojas and R. Ruiz-Baier in that article.
 
 GitHub's "Cite this repository" button gives the citation of the software itself, taken from [`CITATION.cff`](CITATION.cff). A DOI for each release will be added through Zenodo.
 
