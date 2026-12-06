@@ -1,0 +1,37 @@
+name: FEniCSx
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Some GitHub runners expose an RDMA network device (mana_0 on Azure). UCX, the communication
+# library of the MPICH build of conda-forge, then tries to open it, fails, and MPI_Init aborts
+# with exit code 143 as soon as dolfinx is imported. The serial runs of this repository only
+# need the transports listed here.
+env:
+  UCX_TLS: self,sm,tcp
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fem/fenicsx
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: fem/fenicsx/environment.yml
+          cache-environment: true
+      - name: Install
+        run: pip install -e .
+      - name: Run tests
+        run: pytest -v
+      - name: Run notebooks
+        run: |
+          for notebook in notebooks/*/*.ipynb; do
+            jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=1200 \
+              --output-dir "$RUNNER_TEMP/notebooks" "$notebook"
+          done

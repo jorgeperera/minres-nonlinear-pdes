@@ -1,0 +1,96 @@
+name: Precompute
+
+# Runs a script of fem/ngsolve/scripts or fem/fenicsx/scripts that stores long computations
+# in the data folder of that library, uploads the data as an artifact and commits it to the
+# branch that was run. Runs on demand, or on a push to a branch whose name starts with
+# "precompute-"; on a push, the script is the NGSolve one named in SCRIPT below.
+
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script name in fem/<library>/scripts, without .py"
+        required: true
+      library:
+        description: "ngsolve or fenicsx"
+        required: false
+        default: ngsolve
+      from_run:
+        description: "Id of an earlier run: commit the file of the script from its artifact instead of computing"
+        required: false
+        default: ""
+  push:
+    branches: ["precompute-**"]
+
+env:
+  SCRIPT: strategy_comparison
+  LIBRARY: ${{ inputs.library || 'ngsolve' }}
+  # Keeps UCX (MPICH of conda-forge) away from the RDMA device of some runners, where MPI_Init
+  # aborts with exit code 143 (see fenicsx.yml).
+  UCX_TLS: self,sm,tcp
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  precompute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    defaults:
+      run:
+        working-directory: fem/${{ inputs.library || 'ngsolve' }}
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+      - if: env.LIBRARY == 'ngsolve' && !inputs.from_run
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: env.LIBRARY == 'ngsolve' && !inputs.from_run
+        name: Install NGSolve
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e .
+      - if: env.LIBRARY == 'fenicsx' && !inputs.from_run
+        uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: fem/fenicsx/environment.yml
+          cache-environment: true
+      - if: env.LIBRARY == 'fenicsx' && !inputs.from_run
+        name: Install FEniCSx
+        run: pip install -e .
+      - name: Run
+        if: ${{ !inputs.from_run }}
+        env:
+          OMP_NUM_THREADS: "1"
+        run: python scripts/${{ inputs.script || env.SCRIPT }}.py --workers "$(nproc)"
+      - uses: actions/upload-artifact@v4
+        if: ${{ !inputs.from_run }}
+        with:
+          name: ${{ env.LIBRARY }}-${{ inputs.script || env.SCRIPT }}
+          path: fem/${{ env.LIBRARY }}/data/
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.from_run }}
+        with:
+          name: ${{ env.LIBRARY }}-${{ inputs.script }}
+          path: ${{ runner.temp }}/artifact
+          run-id: ${{ inputs.from_run }}
+          github-token: ${{ github.token }}
+      - name: Take the file of the script from the artifact
+        if: ${{ inputs.from_run }}
+        working-directory: .
+        run: |
+          file="$(find "${{ runner.temp }}/artifact" -name "${{ inputs.script }}.json" | head -n 1)"
+          test -n "$file"
+          cp "$file" "$(find fem/${{ env.LIBRARY }}/data -name "${{ inputs.script }}.json" | head -n 1)"
+      - name: Commit the data
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fem/${{ env.LIBRARY }}/data
+          git diff --cached --quiet || git commit -m "Store the results of ${{ env.LIBRARY }}/${{ inputs.script || env.SCRIPT }}"
+          git pull --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minres-ngsolve"
+version = "1.0.0"
+description = "Residual minimization in discrete dual norms for linear and nonlinear PDEs, with NGSolve"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Jorge L. Perera O." }]
+requires-python = ">=3.10"
+dependencies = ["ngsolve==6.2.2608", "numpy"]
+
+[tool.setuptools.packages.find]
+include = ["minres_ngsolve*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,10 @@
+N (pre-adapted)  Newton iterations  N (adaptive)  Newton iterations
+            744                 28            25                 26
+           2883                 15           113                  9
+          11349                 10           433                 10
+          45033                 10          1401                 10
+         179409                  9          4156                  9
+              -                  -         12581                  6
+              -                  -         38856                  9
+              -                  -        114308                 10
+              -                  -        189902                 24

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minres-fenicsx"
+version = "1.0.0"
+description = "Residual minimization in discrete dual norms for linear and nonlinear PDEs, with FEniCSx"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Jorge L. Perera O." }]
+requires-python = ">=3.10"
+# dolfinx is installed with conda (see environment.yml), not with pip.
+dependencies = ["numpy"]
+
+[tool.setuptools.packages.find]
+include = ["minres_fenicsx*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

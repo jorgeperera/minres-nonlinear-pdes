@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the article that introduces the method."
+title: "minres-nonlinear-pdes: residual minimization in discrete dual norms for linear and nonlinear PDEs"
+type: software
+authors:
+  - family-names: "Perera O."
+    given-names: "Jorge L."
+    orcid: "https://orcid.org/0009-0007-7781-9670"
+    affiliation: "Instituto de Matemáticas, Pontificia Universidad Católica de Valparaíso, Chile"
+repository-code: "https://github.com/jorgeperera/minres-nonlinear-pdes"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-27"
+keywords:
+  - residual minimization
+  - discrete dual norms
+  - Banach spaces
+  - nonlinear PDEs
+  - p-Laplacian
+  - finite element method
+  - NGSolve
+  - FEniCSx
+preferred-citation:
+  type: article
+  title: "A Residual Minimization Approach for Nonlinear Partial Differential Equations Set in Banach Spaces"
+  authors:
+    - family-names: "Muga"
+      given-names: "Ignacio"
+    - family-names: "Perera"
+      given-names: "Jorge"
+      orcid: "https://orcid.org/0009-0007-7781-9670"
+    - family-names: "Rojas"
+      given-names: "Sergio"
+    - family-names: "Ruiz-Baier"
+      given-names: "Ricardo"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2604.00341"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2604.00341"

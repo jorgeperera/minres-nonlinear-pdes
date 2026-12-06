@@ -1,0 +1,2861 @@
+{
+ "meshes": 6,
+ "runs": [
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 1.5,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    20,
+    22,
+    21,
+    21,
+    22,
+    23
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.07505585021459145,
+    0.038035892702481325,
+    0.01904264839824618,
+    0.00951712512099541,
+    0.0047563638698468426,
+    0.0023775081480668656
+   ],
+   "estimator": [
+    0.06139396626967787,
+    0.031335980531288415,
+    0.015785270226053045,
+    0.007907349422698695,
+    0.003955263462934042,
+    0.0019777451605717845
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 1.5,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    20,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.07505585021459145,
+    0.03803589266250801,
+    0.019042648395307553,
+    0.0095171251200042,
+    0.004756363869915766,
+    0.00237750814807577
+   ],
+   "estimator": [
+    0.06139396626967787,
+    0.031335980530989946,
+    0.01578527022842267,
+    0.00790734944673824,
+    0.003955263462896176,
+    0.001977745160534932
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 1.5,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    20,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.07505585021459145,
+    0.03803589266250801,
+    0.019042648395307553,
+    0.0095171251200042,
+    0.004756363869915766,
+    0.00237750814807577
+   ],
+   "estimator": [
+    0.06139396626967787,
+    0.031335980530989946,
+    0.01578527022842267,
+    0.00790734944673824,
+    0.003955263462896176,
+    0.001977745160534932
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 1.5,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    19,
+    21,
+    21,
+    21,
+    22,
+    23
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.07505585021742668,
+    0.038035892699969764,
+    0.01904264839468307,
+    0.009517125119532791,
+    0.004756363869846446,
+    0.00237750814806669
+   ],
+   "estimator": [
+    0.0613939662696779,
+    0.031335980531288554,
+    0.015785270226053146,
+    0.007907349422699944,
+    0.003955263462934041,
+    0.0019777451605717863
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 1.5,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    19,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.07505585021742668,
+    0.038035892699881446,
+    0.019042648394671412,
+    0.009517125119544646,
+    0.004756363869842638,
+    0.002377508148062993
+   ],
+   "estimator": [
+    0.0613939662696779,
+    0.03133598053103751,
+    0.015785270228443195,
+    0.007907349446737726,
+    0.003955263462893128,
+    0.0019777451605334437
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 1.5,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    19,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.07505585021742668,
+    0.038035892699881446,
+    0.019042648394671412,
+    0.009517125119544646,
+    0.004756363869842638,
+    0.002377508148062993
+   ],
+   "estimator": [
+    0.0613939662696779,
+    0.03133598053103751,
+    0.015785270228443195,
+    0.007907349446737726,
+    0.003955263462893128,
+    0.0019777451605334437
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 3.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    43,
+    46,
+    39,
+    38,
+    37,
+    34
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.08798236103057447,
+    0.04783593617910112,
+    0.024547610005744232,
+    0.012409686083020779,
+    0.0062350492530964035,
+    0.0031246150630808243
+   ],
+   "estimator": [
+    0.11053891182582805,
+    0.052831591057250334,
+    0.025220047187606936,
+    0.012247072864120485,
+    0.006024354681701686,
+    0.0029862034231857354
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 3.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    43,
+    7,
+    7,
+    7,
+    8,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.08798236103057447,
+    0.04783593617945439,
+    0.024547610005899494,
+    0.012409686083035654,
+    0.006235049253096253,
+    0.003124615063080385
+   ],
+   "estimator": [
+    0.11053891182582805,
+    0.05283159105725033,
+    0.0252200471876069,
+    0.012247072864120497,
+    0.0060243546817017055,
+    0.0029862034231857384
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 3.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    43,
+    7,
+    7,
+    7,
+    8,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.08798236103057447,
+    0.04783593617945439,
+    0.024547610005899494,
+    0.012409686083035654,
+    0.006235049253096253,
+    0.003124615063080385
+   ],
+   "estimator": [
+    0.11053891182582805,
+    0.05283159105725033,
+    0.0252200471876069,
+    0.012247072864120497,
+    0.0060243546817017055,
+    0.0029862034231857384
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 3.0,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.08798236103064594,
+    0.047835936179489016,
+    0.024547610005691174,
+    0.012409686083044316,
+    0.006235049253106685,
+    0.003124615063091991
+   ],
+   "estimator": [
+    0.11053891182746686,
+    0.052831591060251926,
+    0.025220047192658784,
+    0.012247072872172398,
+    0.006024354693382796,
+    0.002986203438452138
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 3.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    30,
+    6,
+    6,
+    6,
+    7,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.08798236103064594,
+    0.04783593617947833,
+    0.0245476100056298,
+    0.01240968608292097,
+    0.006235049253096239,
+    0.0031246150630806066
+   ],
+   "estimator": [
+    0.11053891182746686,
+    0.05283159105725035,
+    0.02522004718870963,
+    0.012247072866112554,
+    0.006024354681704974,
+    0.002986203423185742
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 3.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    30,
+    6,
+    6,
+    6,
+    7,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.08798236103064594,
+    0.04783593617947833,
+    0.0245476100056298,
+    0.01240968608292097,
+    0.006235049253096239,
+    0.0031246150630806066
+   ],
+   "estimator": [
+    0.11053891182746686,
+    0.05283159105725035,
+    0.02522004718870963,
+    0.012247072866112554,
+    0.006024354681704974,
+    0.002986203423185742
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 1.1,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    147,
+    428,
+    477,
+    977,
+    497,
+    389
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.06769789076204515,
+    0.03383439072192718,
+    0.016966822949455732,
+    0.008544774980367048,
+    0.004267461272972548,
+    0.0021905357816862083
+   ],
+   "estimator": [
+    0.036687982306358474,
+    0.019694057655212205,
+    0.0104278361756696,
+    0.005308892243827824,
+    0.002667559912513797,
+    0.0013407640534345408
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 1.1,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    147,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.06769789076204515,
+    0.07113281131054962
+   ],
+   "estimator": [
+    0.036687982306358474,
+    0.036238025535422005
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 1.1,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    147,
+    37,
+    31,
+    36,
+    35,
+    34
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.06769789076204515,
+    0.03383439072426284,
+    0.016966822999289973,
+    0.008544774980078284,
+    0.004267461272908825,
+    0.002190535781712427
+   ],
+   "estimator": [
+    0.036687982306358474,
+    0.019694057655193085,
+    0.010427836175670281,
+    0.005308892243827799,
+    0.0026675599125074046,
+    0.0013407640534354112
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 1.1,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    90,
+    419,
+    442,
+    1234,
+    515,
+    398
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.06769789179081073,
+    0.03383439075504824,
+    0.01696682299960368,
+    0.008544774981738393,
+    0.004267461273009033,
+    0.002190535781712418
+   ],
+   "estimator": [
+    0.03668798230728249,
+    0.019694057655215126,
+    0.010427836175670281,
+    0.005308892243827847,
+    0.002667559912513808,
+    0.0013407640534355003
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 1.1,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    90,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.06769789179081073,
+    0.07113281237134253
+   ],
+   "estimator": [
+    0.03668798230728249,
+    0.036238025614811493
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 1.1,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    90,
+    130,
+    29,
+    31,
+    32,
+    32
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.06769789179081073,
+    0.033834390755049966,
+    0.016966822999608118,
+    0.008544774981737266,
+    0.0042674612730201015,
+    0.002190535781712332
+   ],
+   "estimator": [
+    0.03668798230728249,
+    0.019694057655215216,
+    0.0104278361756703,
+    0.005308892243827843,
+    0.0026675599125138257,
+    0.001340764053435485
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 10.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    525,
+    479,
+    434,
+    373,
+    317,
+    314
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.12446511095421281,
+    0.07224379277385409,
+    0.037012713436354094,
+    0.018380249601552275,
+    0.009153321261087184,
+    0.004566031895913245
+   ],
+   "estimator": [
+    0.3146389439347613,
+    0.11726999681810543,
+    0.046514803935368144,
+    0.01980485787988186,
+    0.009021675275450624,
+    0.004291359705663241
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 10.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    525,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.12446511095421281,
+    0.12394846202038164
+   ],
+   "estimator": [
+    0.3146389439347613,
+    0.45824121684351415
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 10.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    525,
+    23,
+    22,
+    23,
+    25,
+    27
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.12446511095421281,
+    0.07224379277369353,
+    0.03701271343632016,
+    0.018380249601573476,
+    0.009153321261073563,
+    0.004566031895913788
+   ],
+   "estimator": [
+    0.3146389439347613,
+    0.11726999681810543,
+    0.046514803935368144,
+    0.01980485787988189,
+    0.009021675275450638,
+    0.004291359705663241
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 10.0,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    240,
+    240,
+    240,
+    240,
+    240,
+    240
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.12446511095417473,
+    0.07224379277369807,
+    0.037012713436302615,
+    0.018380249601572862,
+    0.009153321261080444,
+    0.0045660318959133694
+   ],
+   "estimator": [
+    0.3146389439347613,
+    0.11726999681810632,
+    0.04651480393537076,
+    0.01980485787988654,
+    0.009021675275457027,
+    0.004291359705671201
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 10.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    240,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.12446511095417473,
+    0.12394846202034501
+   ],
+   "estimator": [
+    0.3146389439347613,
+    0.4582412168420401
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 10.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    240,
+    31
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.12446511095417473,
+    0.12394846202034501
+   ],
+   "estimator": [
+    0.3146389439347613,
+    0.4582412168420401
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 20.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    2155,
+    1573,
+    1238,
+    963,
+    803,
+    714
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.14719190700832097,
+    0.08777349975471,
+    0.04718688184808049,
+    0.023126064804517586,
+    0.011244198324918917,
+    0.005518648640100237
+   ],
+   "estimator": [
+    0.677485338417322,
+    0.21869091761028972,
+    0.08109168154037634,
+    0.03313551183693306,
+    0.01467747941276472,
+    0.0068781581225142415
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 20.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    2155,
+    5
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.14719190700832097,
+    0.1474058073399201
+   ],
+   "estimator": [
+    0.677485338417322,
+    3.8028484575751778
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 20.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    2155,
+    5
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.14719190700832097,
+    0.1474058073399201
+   ],
+   "estimator": [
+    0.677485338417322,
+    3.8028484575751778
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 1",
+   "p": 20.0,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    540,
+    540,
+    540,
+    540,
+    540,
+    540
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.14719190700826656,
+    0.08777349975462566,
+    0.047186881847663495,
+    0.02312606480448809,
+    0.011244198324950104,
+    0.005518648640089566
+   ],
+   "estimator": [
+    0.6774853384173234,
+    0.21869091761028972,
+    0.08109168154037634,
+    0.033135511836932974,
+    0.014677479412764758,
+    0.006878158122514298
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 20.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    540,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.14719190700826656,
+    0.14740580733986647
+   ],
+   "estimator": [
+    0.6774853384173234,
+    3.802848457512578
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 1",
+   "p": 20.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    540,
+    140
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.14719190700826656,
+    0.14740580733986647
+   ],
+   "estimator": [
+    0.6774853384173234,
+    3.802848457512578
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 1.5,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    26,
+    31,
+    30,
+    29,
+    29,
+    28
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.18283628179095335,
+    0.10899166097860051,
+    0.059904784212626315,
+    0.03178879769785221,
+    0.016485146237492,
+    0.00843457063635068
+   ],
+   "estimator": [
+    0.18839888413345623,
+    0.13147643327389585,
+    0.08450263702446018,
+    0.05305703089880557,
+    0.03301767640985312,
+    0.02046201654492449
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 1.5,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    26,
+    11,
+    9,
+    9,
+    9,
+    9
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.18283628179095335,
+    0.10899166095602579,
+    0.05990478421503505,
+    0.031788797696106964,
+    0.01648514624085545,
+    0.008434570637621963
+   ],
+   "estimator": [
+    0.18839888413345623,
+    0.13147643327389583,
+    0.08450263702446015,
+    0.053057030898805584,
+    0.03301767640985164,
+    0.020462016544923963
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 1.5,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    26,
+    11,
+    9,
+    9,
+    9,
+    9
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.18283628179095335,
+    0.10899166095602579,
+    0.05990478421503505,
+    0.031788797696106964,
+    0.01648514624085545,
+    0.008434570637621963
+   ],
+   "estimator": [
+    0.18839888413345623,
+    0.13147643327389583,
+    0.08450263702446015,
+    0.053057030898805584,
+    0.03301767640985164,
+    0.020462016544923963
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 1.5,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    18,
+    19,
+    20,
+    22,
+    21,
+    22
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.18283628181258732,
+    0.10899166094981062,
+    0.05990478419959396,
+    0.03178879769585189,
+    0.016485146240494818,
+    0.008434570637516148
+   ],
+   "estimator": [
+    0.18839888413018346,
+    0.13147643327389374,
+    0.08450263702446009,
+    0.053057030898712436,
+    0.033017676409232026,
+    0.020462016544924574
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 1.5,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    18,
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.18283628181258732,
+    0.10899166094981166,
+    0.059904784199593934,
+    0.03178879769587373,
+    0.016485146240497774,
+    0.00843457063751627
+   ],
+   "estimator": [
+    0.18839888413018346,
+    0.13147643327389585,
+    0.08450263702446027,
+    0.05305703089880559,
+    0.03301767640985165,
+    0.02046201654492399
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 1.5,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    18,
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.18283628181258732,
+    0.10899166094981166,
+    0.059904784199593934,
+    0.03178879769587373,
+    0.016485146240497774,
+    0.00843457063751627
+   ],
+   "estimator": [
+    0.18839888413018346,
+    0.13147643327389585,
+    0.08450263702446027,
+    0.05305703089880559,
+    0.03301767640985165,
+    0.02046201654492399
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 3.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    53,
+    78,
+    75,
+    74,
+    72,
+    70
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.23093634318274764,
+    0.15646747115319493,
+    0.100772842327446,
+    0.0638806653714897,
+    0.040170662832054393,
+    0.025156974191543065
+   ],
+   "estimator": [
+    0.23805778046328632,
+    0.15326932518643585,
+    0.08588719509081602,
+    0.04584986385326744,
+    0.023880082475170823,
+    0.012260640384883113
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 3.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    53,
+    13,
+    13,
+    14,
+    13,
+    13
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.23093634318274764,
+    0.1564674711541396,
+    0.10077284233238741,
+    0.06388066537268236,
+    0.0401706628354425,
+    0.025156974195092715
+   ],
+   "estimator": [
+    0.23805778046328632,
+    0.15326932518643585,
+    0.08588719509081605,
+    0.04584986385326744,
+    0.023880082475170813,
+    0.012260640384883137
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 3.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    53,
+    13,
+    13,
+    14,
+    13,
+    13
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.23093634318274764,
+    0.1564674711541396,
+    0.10077284233238741,
+    0.06388066537268236,
+    0.0401706628354425,
+    0.025156974195092715
+   ],
+   "estimator": [
+    0.23805778046328632,
+    0.15326932518643585,
+    0.08588719509081605,
+    0.04584986385326744,
+    0.023880082475170813,
+    0.012260640384883137
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 3.0,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.23093634318453912,
+    0.15646747115484474,
+    0.1007728423300134,
+    0.06388066537325378,
+    0.040170662833266785,
+    0.025156974192413334
+   ],
+   "estimator": [
+    0.23805778046334,
+    0.1532693251869723,
+    0.08588719509211232,
+    0.0458498638561899,
+    0.023880082480700577,
+    0.012260640393754905
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 3.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    30,
+    6,
+    6,
+    7,
+    7,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.23093634318453912,
+    0.15646747115485374,
+    0.10077284233001606,
+    0.06388066537326494,
+    0.0401706628332767,
+    0.02515697419242151
+   ],
+   "estimator": [
+    0.23805778046334,
+    0.15326932518643677,
+    0.08588719509157332,
+    0.04584986385326745,
+    0.023880082475240847,
+    0.01226064038488314
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 3.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    30,
+    6,
+    6,
+    7,
+    7,
+    8
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.23093634318453912,
+    0.15646747115485374,
+    0.10077284233001606,
+    0.06388066537326494,
+    0.0401706628332767,
+    0.02515697419242151
+   ],
+   "estimator": [
+    0.23805778046334,
+    0.15326932518643677,
+    0.08588719509157332,
+    0.04584986385326745,
+    0.023880082475240847,
+    0.01226064038488314
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 1.1,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    91,
+    390,
+    268,
+    219,
+    219,
+    205
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.1277447830724677,
+    0.08660253521051503,
+    0.04729262988071401,
+    0.0299497769567524,
+    0.017803203579877334,
+    0.010445849674898457
+   ],
+   "estimator": [
+    0.14756393615899902,
+    0.12970604736064115,
+    0.11161998825105904,
+    0.09636110572802394,
+    0.08320240417652391,
+    0.07184097142981047
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 1.1,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    91,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.1277447830724677,
+    0.1339927548784234
+   ],
+   "estimator": [
+    0.14756393615899902,
+    0.14673783161993964
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 1.1,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    91,
+    26,
+    28,
+    38,
+    36,
+    36
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.1277447830724677,
+    0.08660254144681633,
+    0.047292610095773735,
+    0.02994977115143223,
+    0.017803203273672956,
+    0.010445849094056315
+   ],
+   "estimator": [
+    0.14756393615899902,
+    0.1297060473606378,
+    0.11161998825104566,
+    0.09636110572802688,
+    0.08320240417652365,
+    0.07184097142981992
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 1.1,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    81,
+    149,
+    296,
+    231,
+    212,
+    212
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.12774479909187006,
+    0.08660253703693269,
+    0.04729264849093969,
+    0.0299497732895061,
+    0.017803202835547923,
+    0.010445849059757328
+   ],
+   "estimator": [
+    0.1475639361624333,
+    0.12970604736065675,
+    0.11161998825106301,
+    0.09636110572803322,
+    0.08320240417652482,
+    0.07184097142981992
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 1.1,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    81,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.12774479909187006,
+    0.13399277205623686
+   ],
+   "estimator": [
+    0.1475639361624333,
+    0.14673783267676918
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 1.1,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    81,
+    26,
+    29,
+    44,
+    45,
+    37
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.12774479909187006,
+    0.08660253703693266,
+    0.04729264849099233,
+    0.02994977328950601,
+    0.0178032028355479,
+    0.010445849059757244
+   ],
+   "estimator": [
+    0.1475639361624333,
+    0.12970604736065677,
+    0.11161998825106309,
+    0.09636110572803323,
+    0.08320240417652487,
+    0.07184097142982007
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 10.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    635,
+    8610
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.3332901104156632,
+    0.29299378503544515
+   ],
+   "estimator": [
+    0.46303863277823615,
+    0.2361650954513406
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 10.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    635,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.3332901104156632,
+    0.3331219284134136
+   ],
+   "estimator": [
+    0.46303863277823615,
+    1.6159843578805908
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 10.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    635,
+    28,
+    43,
+    53,
+    64,
+    75
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.3332901104156632,
+    0.29128599404426486,
+    0.24891856630883466,
+    0.21175259986877884,
+    0.181694801134032,
+    0.15675095240585712
+   ],
+   "estimator": [
+    0.46303863277823615,
+    0.2984913306184076,
+    0.15518318801184192,
+    0.07837880032766652,
+    0.039211885004167286,
+    0.01959983204458059
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 10.0,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    240,
+    240,
+    240,
+    240,
+    240,
+    240
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.3332901104153251,
+    0.29128599404344074,
+    0.24891856630650586,
+    0.21175259986366848,
+    0.18169480112600742,
+    0.1567509524222699
+   ],
+   "estimator": [
+    0.46303863277823665,
+    0.29849133061840827,
+    0.15518318801184328,
+    0.07837880032750086,
+    0.03921188500417409,
+    0.01959983204459047
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 10.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089
+   ],
+   "newton_iterations": [
+    240,
+    13,
+    18,
+    20
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.3332901104153251,
+    0.2912859940434383,
+    0.24891856630650958,
+    0.24894931355308408
+   ],
+   "estimator": [
+    0.46303863277823665,
+    0.29849133061851607,
+    0.155183188011865,
+    0.1038561499655017
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 10.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    240,
+    13,
+    18,
+    21,
+    27,
+    32
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "direct",
+    "direct",
+    "direct",
+    "direct",
+    "direct"
+   ],
+   "error": [
+    0.3332901104153251,
+    0.2912859940434383,
+    0.24891856630650958,
+    0.21175259986363545,
+    0.18169480112600653,
+    0.15675095242226683
+   ],
+   "estimator": [
+    0.46303863277823665,
+    0.29849133061851607,
+    0.155183188011865,
+    0.07837880032850207,
+    0.03921188500416701,
+    0.019599832044581045
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 20.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    1981,
+    10467
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.37720290501256104,
+    0.36489483838485137
+   ],
+   "estimator": [
+    0.8521899837747198,
+    0.07324179234976097
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 20.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    1981,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.37720290501256104,
+    0.37748590876631166
+   ],
+   "estimator": [
+    0.8521899837747198,
+    114.80047673077117
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 20.0,
+   "jacobian": "symmetric",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    1981,
+    27
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.37720290501256104,
+    0.37748590876631166
+   ],
+   "estimator": [
+    0.8521899837747198,
+    114.80047673077117
+   ]
+  },
+  {
+   "strategy": "continuation",
+   "problem": "Problem 2",
+   "p": 20.0,
+   "jacobian": "exact",
+   "max_iterations_direct": null,
+   "ndofs": [
+    25,
+    81,
+    289,
+    1089,
+    4225,
+    16641
+   ],
+   "newton_iterations": [
+    540,
+    540,
+    540,
+    540,
+    540,
+    540
+   ],
+   "converged": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "method": [
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation",
+    "continuation"
+   ],
+   "error": [
+    0.3772029050125018,
+    0.35155995334079626,
+    0.32751629612394473,
+    0.30344026261191354,
+    0.28106144295641244,
+    0.2608222857792326
+   ],
+   "estimator": [
+    0.8521899837747198,
+    0.5659011521769385,
+    0.2792518416410759,
+    0.1374323613856779,
+    0.06778258100988267,
+    0.033582954648711076
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 20.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 20,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    540,
+    20
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.3772029050125018,
+    0.37748590876625215
+   ],
+   "estimator": [
+    0.8521899837747198,
+    114.80047672833362
+   ]
+  },
+  {
+   "strategy": "nested",
+   "problem": "Problem 2",
+   "p": 20.0,
+   "jacobian": "exact",
+   "max_iterations_direct": 500,
+   "ndofs": [
+    25,
+    81
+   ],
+   "newton_iterations": [
+    540,
+    51
+   ],
+   "converged": [
+    true,
+    false
+   ],
+   "method": [
+    "continuation",
+    "direct"
+   ],
+   "error": [
+    0.3772029050125018,
+    0.37748590876625215
+   ],
+   "estimator": [
+    0.8521899837747198,
+    114.80047672833362
+   ]
+  }
+ ]
+}

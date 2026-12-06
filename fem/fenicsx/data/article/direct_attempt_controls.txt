@@ -1,0 +1,12 @@
+strategy of the scripts                       N = [939, 3653, 14409, 57233]
+                                              Newton iterations [25, 12, 22, 32], method ['continuation', 'direct', 'direct', 'direct']
+                                              error on the last mesh 6.0892918492e-03
+limit of 30 for the direct attempts           N = [939, 3653, 14409, 57233]
+                                              Newton iterations [25, 12, 22, 70], method ['continuation', 'direct', 'direct', 'fallback']
+                                              error on the last mesh 6.0892918492e-03
+quadrature and boundary values of NGSolve     N = [939, 3653, 14409, 57233]
+                                              Newton iterations [28, 12, 22, 32], method ['continuation', 'direct', 'direct', 'direct']
+                                              error on the last mesh 6.0902619047e-03
+initial guess with r_h = 0                    N = [939, 3653, 14409, 57233]
+                                              Newton iterations [25, 9, 9, 9], method ['continuation', 'direct', 'direct', 'direct']
+                                              error on the last mesh 6.0892918492e-03

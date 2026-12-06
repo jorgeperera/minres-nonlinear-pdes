@@ -1,0 +1,14 @@
+name: minres-fenicsx
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - fenics-dolfinx=0.11.0
+  - mpich
+  - numpy
+  - matplotlib
+  - jupyterlab
+  - nbconvert
+  - ipykernel
+  - pytest
+  - pip

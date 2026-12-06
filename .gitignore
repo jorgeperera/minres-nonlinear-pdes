@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local run outputs (precomputed results that notebooks read live in fem/*/data/)
+outputs/
+*.vtu
+*.vtk
+*.pvd
+
+# Editors and operating systems
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+strategy of the scripts                       N = [744, 2883, 11349, 45033, 179409]
+                                              Newton iterations [28, 15, 10, 10, 9], method ['continuation', 'direct', 'direct', 'direct', 'direct']
+                                              error on the last mesh 3.0333056791e-03
+limit of 30 for the direct attempts           N = [744, 2883, 11349, 45033, 179409]
+                                              Newton iterations [28, 15, 10, 10, 9], method ['continuation', 'direct', 'direct', 'direct', 'direct']
+                                              error on the last mesh 3.0333056791e-03
+initial guess with r_h = 0                    N = [744, 2883, 11349, 45033, 179409]
+                                              Newton iterations [28, 9, 9, 9, 9], method ['continuation', 'direct', 'direct', 'direct', 'direct']
+                                              error on the last mesh 3.0333056791e-03

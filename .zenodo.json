@@ -1,0 +1,48 @@
+{
+  "upload_type": "software",
+  "title": "minres-nonlinear-pdes: residual minimization in discrete dual norms for linear and nonlinear PDEs",
+  "description": "<p>Tutorials (Jupyter notebooks) and a reusable solver for residual minimization in discrete dual norms (MinRes) applied to linear and nonlinear partial differential equations, with test spaces that may be Hilbert or Banach spaces. The guiding example is the p-Laplacian. The code reproduces the numerical experiments of the article <em>A Residual Minimization Approach for Nonlinear Partial Differential Equations Set in Banach Spaces</em> (I. Muga, J. Perera, S. Rojas and R. Ruiz-Baier, arXiv:2604.00341). Implemented with NGSolve.</p>",
+  "creators": [
+    {
+      "name": "Perera O., Jorge L.",
+      "orcid": "0009-0007-7781-9670",
+      "affiliation": "Instituto de Matemáticas, Pontificia Universidad Católica de Valparaíso, Chile"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Muga, Ignacio",
+      "type": "Researcher",
+      "affiliation": "Instituto de Matemáticas, Pontificia Universidad Católica de Valparaíso, Chile"
+    },
+    {
+      "name": "Rojas, Sergio",
+      "type": "Researcher",
+      "affiliation": "School of Mathematics, Monash University, Australia"
+    },
+    {
+      "name": "Ruiz-Baier, Ricardo",
+      "type": "Researcher",
+      "affiliation": "School of Mathematics, Monash University, Australia; Universidad Adventista de Chile, Chile"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "residual minimization",
+    "discrete dual norms",
+    "Banach spaces",
+    "nonlinear PDEs",
+    "p-Laplacian",
+    "finite element method",
+    "NGSolve"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2604.00341",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "The doctoral studies of J. Perera are funded by ANID-Subdirección de Capital Humano/Doctorado Nacional/2025-21250504."
+}
