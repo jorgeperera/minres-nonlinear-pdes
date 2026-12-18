@@ -1,6 +1,6 @@
 """Runs of nested iteration, shown in notebook 05.
 
-On the first mesh the continuation in p with an adaptive step computes the solution. On
+On the first mesh the continuation in p with step reduction computes the solution. On
 every other mesh Newton's method starts directly at the target exponent from the solution
 on the previous mesh, with no fallback. The continuation on every mesh is also run, for
 comparison. The results are written to ``data/p_laplacian/nested_iteration.json``.

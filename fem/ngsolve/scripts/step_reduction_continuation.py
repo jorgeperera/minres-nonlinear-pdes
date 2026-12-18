@@ -1,14 +1,14 @@
-"""Runs of the continuation in p with an adaptive step, shown in notebook 04.
+"""Runs of the continuation in p with step reduction, shown in notebook 04.
 
 The p-Laplacian is solved on five uniformly refined meshes, starting the continuation again
 at p = 2 on every mesh. After a failed Newton solve the step is halved (at most three times
 in a row) and Newton restarts from the last converged exponent. The runs are grouped in
 experiments, and the results are written to
-``data/p_laplacian/adaptive_step_continuation.json``.
+``data/p_laplacian/step_reduction_continuation.json``.
 
-Usage (from ``fem/fenicsx``)::
+Usage (from ``fem/ngsolve``)::
 
-    python scripts/adaptive_step_continuation.py [--workers 4]
+    python scripts/step_reduction_continuation.py [--workers 4]
 """
 
 import argparse
@@ -20,7 +20,7 @@ from pathlib import Path
 PROBLEMS = {"Problem 1": "liu_yan_smooth", "Problem 2": "liu_yan_singular"}
 JACOBIANS = ("symmetric", "exact")
 MESHES = 5
-OUTPUT = Path(__file__).resolve().parent.parent / "data" / "p_laplacian" / "adaptive_step_continuation.json"
+OUTPUT = Path(__file__).resolve().parent.parent / "data" / "p_laplacian" / "step_reduction_continuation.json"
 
 
 def cases():
@@ -35,7 +35,9 @@ def cases():
 
 
 def run(case):
-    from minres_fenicsx import (
+    import ngsolve as ngs
+
+    from minres_ngsolve import (
         Continuation,
         ContinuationSettings,
         NewtonSettings,
@@ -43,9 +45,10 @@ def run(case):
         solve,
     )
 
+    ngs.SetNumThreads(1)
     experiment, name, p, jacobian, step, budget, kappa = case
     problem = getattr(problems, PROBLEMS[name])(p, regularization=kappa)
-    strategy = Continuation(ContinuationSettings(step=step, adaptive_step=True),
+    strategy = Continuation(ContinuationSettings(step=step, reduce_step=True),
                             NewtonSettings(jacobian=jacobian, max_iterations=budget))
     results = solve(problem, strategy=strategy, max_meshes=MESHES)
     return {

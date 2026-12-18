@@ -33,7 +33,7 @@ The repository is organized first by method and then by library.
 1. [The problem and the method: the linear case $p = 2$.](fem/ngsolve/notebooks/p_laplacian/01_problem_and_method.ipynb)
 2. [Newton's method for a fixed $p$.](fem/ngsolve/notebooks/p_laplacian/02_newton_fixed_p.ipynb)
 3. [Continuation in $p$ with a fixed step.](fem/ngsolve/notebooks/p_laplacian/03_fixed_step_continuation.ipynb)
-4. [Continuation in $p$ with an adaptive step.](fem/ngsolve/notebooks/p_laplacian/04_adaptive_step_continuation.ipynb)
+4. [Continuation in $p$ with step reduction after a failure.](fem/ngsolve/notebooks/p_laplacian/04_step_reduction_continuation.ipynb)
 5. [Nested iteration: starting from the solution on the previous mesh.](fem/ngsolve/notebooks/p_laplacian/05_nested_iteration.ipynb)
 6. [The combined strategy.](fem/ngsolve/notebooks/p_laplacian/06_combined_strategy.ipynb)
 7. [Comparison of the strategies.](fem/ngsolve/notebooks/p_laplacian/07_strategy_comparison.ipynb)

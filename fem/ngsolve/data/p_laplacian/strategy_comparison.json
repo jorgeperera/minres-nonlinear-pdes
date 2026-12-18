@@ -1323,7 +1323,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 1.5,
    "jacobian": "symmetric",
@@ -1385,7 +1385,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 1.5,
    "jacobian": "exact",
@@ -1447,7 +1447,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 3.0,
    "jacobian": "symmetric",
@@ -1509,7 +1509,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 3.0,
    "jacobian": "exact",
@@ -1571,7 +1571,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 1.1,
    "jacobian": "symmetric",
@@ -1633,7 +1633,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 1.1,
    "jacobian": "exact",
@@ -1695,7 +1695,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 10.0,
    "jacobian": "symmetric",
@@ -1757,7 +1757,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 10.0,
    "jacobian": "exact",
@@ -1819,7 +1819,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 20.0,
    "jacobian": "symmetric",
@@ -1881,7 +1881,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 20.0,
    "jacobian": "exact",
@@ -1943,7 +1943,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 1.01,
    "jacobian": "symmetric",
@@ -2005,7 +2005,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 1",
    "p": 1.01,
    "jacobian": "exact",
@@ -2039,7 +2039,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 1.5,
    "jacobian": "symmetric",
@@ -2101,7 +2101,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 1.5,
    "jacobian": "exact",
@@ -2163,7 +2163,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 3.0,
    "jacobian": "symmetric",
@@ -2225,7 +2225,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 3.0,
    "jacobian": "exact",
@@ -2287,7 +2287,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 1.1,
    "jacobian": "symmetric",
@@ -2349,7 +2349,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 1.1,
    "jacobian": "exact",
@@ -2411,7 +2411,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 10.0,
    "jacobian": "symmetric",
@@ -2445,7 +2445,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 10.0,
    "jacobian": "exact",
@@ -2507,7 +2507,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 20.0,
    "jacobian": "symmetric",
@@ -2541,7 +2541,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 20.0,
    "jacobian": "exact",
@@ -2603,7 +2603,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 1.01,
    "jacobian": "symmetric",
@@ -2630,7 +2630,7 @@
    ]
   },
   {
-   "strategy": "adaptive step",
+   "strategy": "step reduction",
    "problem": "Problem 2",
    "p": 1.01,
    "jacobian": "exact",

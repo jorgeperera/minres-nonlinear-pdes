@@ -3,14 +3,14 @@
 Five strategies, each on six meshes with uniform refinement:
 
 * "fixed step": the continuation in p from 2 on every mesh, step 0.1, failures ignored;
-* "adaptive step": the continuation on every mesh, step 0.1, halved after a failure;
+* "step reduction": the continuation on every mesh, step 0.1, halved after a failure;
 * "nested": nested iteration with no fallback;
-* "combined": nested iteration with the adaptive continuation as fallback;
+* "combined": nested iteration with the continuation with step reduction as fallback;
 * "combined + homotopy": the same, with a Newton homotopy before the fallback.
 
 Nested iteration uses direct attempts of at most 30 Newton iterations, as in the article,
-and the adaptive continuation on the first mesh. Each run records the Newton iterations
-and the wall-clock time per mesh (one thread per run). The results are written to
+and the continuation with step reduction on the first mesh. Each run records the Newton
+iterations and the wall-clock time per mesh (one thread per run). The results are written to
 ``data/p_laplacian/strategy_comparison.json``.
 
 Usage (from ``fem/ngsolve``)::
@@ -28,7 +28,7 @@ from pathlib import Path
 PROBLEMS = {"Problem 1": "liu_yan_smooth", "Problem 2": "liu_yan_singular"}
 EXPONENTS = (1.5, 3.0, 1.1, 10.0, 20.0, 1.01)
 JACOBIANS = ("symmetric", "exact")
-STRATEGIES = ("fixed step", "adaptive step", "nested", "combined", "combined + homotopy")
+STRATEGIES = ("fixed step", "step reduction", "nested", "combined", "combined + homotopy")
 MESHES = 6
 MAX_ITERATIONS_DIRECT = 30
 OUTPUT = Path(__file__).resolve().parent.parent / "data" / "p_laplacian" / "strategy_comparison.json"
@@ -48,8 +48,8 @@ def build_strategy(name, newton):
     )
 
     if name == "fixed step":
-        return Continuation(ContinuationSettings(adaptive_step=False), newton)
-    if name == "adaptive step":
+        return Continuation(ContinuationSettings(reduce_step=False), newton)
+    if name == "step reduction":
         return Continuation(newton=newton)
     fallback = None if name == "nested" else Continuation(newton=newton)
     homotopy = HomotopySettings() if name == "combined + homotopy" else None

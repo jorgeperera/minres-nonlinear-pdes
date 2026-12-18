@@ -1,6 +1,6 @@
 """Runs of the combined strategy and of the Newton homotopy, shown in notebook 06.
 
-On the first mesh the continuation in p with an adaptive step computes the solution. On
+On the first mesh the continuation in p with step reduction computes the solution. On
 every other mesh Newton's method starts directly at the target exponent from the solution
 on the previous mesh, at most 20 iterations. If this direct attempt fails, the variants try
 

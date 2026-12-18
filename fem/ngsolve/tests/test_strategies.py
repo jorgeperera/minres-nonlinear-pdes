@@ -32,11 +32,11 @@ def test_continuation_path_ends_exactly_at_the_target():
     assert values == [2.0, 1.9, 1.8, 1.7, 1.6, 1.55]
 
 
-def test_fixed_and_adaptive_steps_agree_when_newton_never_fails():
-    fixed = solve(problems.liu_yan_smooth(1.5), Continuation(ContinuationSettings(adaptive_step=False)), max_meshes=3)
-    adaptive = solve(problems.liu_yan_smooth(1.5), Continuation(), max_meshes=3)
-    assert fixed.newton_iterations == adaptive.newton_iterations
-    assert fixed.error == pytest.approx(adaptive.error, rel=1e-12)
+def test_fixed_step_and_step_reduction_agree_when_newton_never_fails():
+    fixed = solve(problems.liu_yan_smooth(1.5), Continuation(ContinuationSettings(reduce_step=False)), max_meshes=3)
+    reduced = solve(problems.liu_yan_smooth(1.5), Continuation(), max_meshes=3)
+    assert fixed.newton_iterations == reduced.newton_iterations
+    assert fixed.error == pytest.approx(reduced.error, rel=1e-12)
 
 
 def test_nested_iteration_without_fallback_matches_the_combined_strategy():

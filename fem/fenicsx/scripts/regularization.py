@@ -2,8 +2,8 @@
 
 For p = 1.2 and p = 1.1, both problems and both Jacobians, nested iteration with direct
 attempts of at most 150 Newton iterations is run on six meshes with the regularization
-kappa between 10^-30 and 10^-4. On the first mesh the continuation in p with an adaptive
-step computes the solution. The results are written to
+kappa between 10^-30 and 10^-4. On the first mesh the continuation in p with step reduction
+computes the solution. The results are written to
 ``data/p_laplacian/regularization.json``.
 
 Usage (from ``fem/fenicsx``)::

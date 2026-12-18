@@ -76,7 +76,7 @@ class ContinuationSettings:
     ----------
     step:
         Size of the step in the continuation parameter (its sign is chosen automatically).
-    adaptive_step:
+    reduce_step:
         If ``False``, the step is fixed and failures are ignored until the target value.
         If ``True``, after a failed Newton solve the iterate goes back to the last converged
         value and the step is multiplied by ``reduction_factor``; after a success the step
@@ -92,7 +92,7 @@ class ContinuationSettings:
     """
 
     step: float = 0.1
-    adaptive_step: bool = True
+    reduce_step: bool = True
     reduction_factor: float = 0.5
     max_reductions: int = 3
     max_attempts_at_target: int = 3
@@ -154,7 +154,7 @@ class Continuation:
                 reductions = 0
                 continue
 
-            if not settings.adaptive_step:
+            if not settings.reduce_step:
                 if at_target:
                     return Outcome(False, iterations, "continuation", path)
                 base = value  # go on from the iterate that did not converge

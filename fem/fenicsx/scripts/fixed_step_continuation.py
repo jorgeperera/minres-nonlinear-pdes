@@ -34,7 +34,7 @@ def run(case):
 
     name, p, jacobian, step = case
     problem = getattr(problems, PROBLEMS[name])(p)
-    strategy = Continuation(ContinuationSettings(step=step, adaptive_step=False), NewtonSettings(jacobian=jacobian))
+    strategy = Continuation(ContinuationSettings(step=step, reduce_step=False), NewtonSettings(jacobian=jacobian))
     results = solve(problem, strategy=strategy, max_meshes=MESHES)
     return {
         "problem": name,
