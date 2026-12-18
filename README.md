@@ -64,19 +64,19 @@ The FEniCSx part is installed with `conda` on Linux and macOS; see [`fem/fenicsx
 
 ## Reproducing the article
 
-Two scripts recompute the numerical results of Section 5 of the article (revised version) with the solver of this repository. After installing it as above, run them from `fem/ngsolve`:
+Two scripts recompute the numerical experiments of the article, Case 1 (smooth solutions) and Case 2 (singular source), with the solver of this repository. After installing it as above, run them from `fem/ngsolve`:
 
 ```bash
-python scripts/article/case1_smooth.py      # Figure 5.1 and Table 5.1
-python scripts/article/case2_singular.py    # Figures 5.2 and 5.3 and Table 5.2
+python scripts/article/case1_smooth.py      # Case 1: smooth solutions
+python scripts/article/case2_singular.py    # Case 2: singular source
 ```
 
 | Result of the article | Script | Stored data | Output |
 | --- | --- | --- | --- |
-| Figure 5.1 and Table 5.1: smooth solutions in 2D and 3D, $p = 1.5$ and $3$, uniform refinement | [`case1_smooth.py`](fem/ngsolve/scripts/article/case1_smooth.py) | [`case1_smooth.json`](fem/ngsolve/data/article/case1_smooth.json) | [`figures/article/`](fem/ngsolve/figures/article) |
-| Figures 5.2 and 5.3 and Table 5.2: singular source, $p = 1.5$, uniform refinement, pre-adapted initial mesh and adaptive refinement | [`case2_singular.py`](fem/ngsolve/scripts/article/case2_singular.py) | [`case2_singular.json`](fem/ngsolve/data/article/case2_singular.json) | [`figures/article/`](fem/ngsolve/figures/article) |
+| Case 1: smooth solutions in 2D and 3D, $p = 1.5$ and $3$, uniform refinement | [`case1_smooth.py`](fem/ngsolve/scripts/article/case1_smooth.py) | [`case1_smooth.json`](fem/ngsolve/data/article/case1_smooth.json) | [`figures/article/`](fem/ngsolve/figures/article) |
+| Case 2: singular source, $p = 1.5$, uniform refinement, pre-adapted initial mesh and adaptive refinement | [`case2_singular.py`](fem/ngsolve/scripts/article/case2_singular.py) | [`case2_singular.json`](fem/ngsolve/data/article/case2_singular.json) | [`figures/article/`](fem/ngsolve/figures/article) |
 
-The figures keep the file names used in the article, and the tables are written to `table1.txt` and `table2.txt`. The stored data, computed with the workflow [`article.yml`](.github/workflows/article.yml) on GitHub Actions, give the same numbers of degrees of freedom and of Newton iterations as Tables 5.1 and 5.2. The settings of the computations and a few remarks on them are in [`fem/ngsolve/scripts/article/README.md`](fem/ngsolve/scripts/article/README.md).
+The figures keep the file names used in the article, and the tables of Newton iterations are written to `table1.txt` and `table2.txt`. The stored data were computed with the workflow [`article.yml`](.github/workflows/article.yml) on GitHub Actions. The settings of the computations and a few remarks on them are in [`fem/ngsolve/scripts/article/README.md`](fem/ngsolve/scripts/article/README.md).
 
 The same scripts are available for the FEniCSx version in [`fem/fenicsx/scripts/article/`](fem/fenicsx/scripts/article), to be run from `fem/fenicsx`, with their results in [`fem/fenicsx/data/article/`](fem/fenicsx/data/article) and [`fem/fenicsx/figures/article/`](fem/fenicsx/figures/article). The results of the article were computed with NGSolve. With FEniCSx the conclusions and the convergence rates are the same, while the numbers differ, mainly because the three-dimensional runs start from different initial meshes and the pre-adaptation and the adaptive refinement produce different meshes; [`fem/fenicsx/scripts/article/README.md`](fem/fenicsx/scripts/article/README.md) compares both versions run by run.
 
