@@ -8,12 +8,12 @@ The repository rewrites, step by step and with explanations, the codes behind th
 
 ## The method in a few lines
 
-Given a nonlinear operator $A$ and data $F$, MinRes looks for the discrete solution $u_h$ in a trial space $\mathbb{U}_h$ that makes the residual $F - A(u_h)$ as small as possible in the dual norm of a discrete test space $\mathbb{V}_h$. This leads to a mixed system for $u_h$ and a residual representative $r_h \in \mathbb{V}_h$, where the duality map $J_{p,\mathbb{V}_h}$ of the test space appears. When the test space is a Hilbert space, the duality map is the Riesz map and is linear; when it is a Banach space, such as a space with an $L^p$ norm of the gradient, the duality map is nonlinear. A power of the norm of $r_h$ gives, at no extra cost, an a posteriori error estimator that can drive adaptive mesh refinement.
+Given a nonlinear operator $`A`$ and data $`F`$, MinRes looks for the discrete solution $`u_h`$ in a trial space $`\mathbb{U}_h`$ that makes the residual $`F - A(u_h)`$ as small as possible in the dual norm of a discrete test space $`\mathbb{V}_h`$. This leads to a mixed system for $`u_h`$ and a residual representative $`r_h \in \mathbb{V}_h`$, where the duality map $`J_{p,\mathbb{V}_h}`$ of the test space appears. When the test space is a Hilbert space, the duality map is the Riesz map and is linear; when it is a Banach space, such as a space with an $`L^p`$ norm of the gradient, the duality map is nonlinear. A power of the norm of $`r_h`$ gives, at no extra cost, an a posteriori error estimator that can drive adaptive mesh refinement.
 
-The guiding example is the $p$-Laplacian,
+The guiding example is the $`p`$-Laplacian,
 
 $$
--\operatorname{div}\left(|\nabla u|^{p-2}\nabla u\right) = f,
+-\mathrm{div}\left(|\nabla u|^{p-2}\nabla u\right) = f,
 $$
 
 but the solver is written so that a different problem only needs its own data: the operator, the norm of the test space, the source, the boundary conditions and the discrete spaces (see [`fem/ngsolve/README.md`](fem/ngsolve/README.md)).
@@ -26,14 +26,14 @@ The repository is organized first by method and then by library.
 | --- | --- | --- |
 | [`fem/ngsolve/`](fem/ngsolve) | Finite element tutorials and solver with [NGSolve](https://ngsolve.org) | Solver and tutorials 01 to 08 available |
 | [`fem/fenicsx/`](fem/fenicsx) | The same tutorials and solver with [FEniCSx](https://fenicsproject.org) | Solver and tutorials 01 to 08 available |
-| [`benchmarks/`](benchmarks) | Reference results that every implementation must reproduce | $p$-Laplacian available |
+| [`benchmarks/`](benchmarks) | Reference results that every implementation must reproduce | $`p`$-Laplacian available |
 
 ## Roadmap for the NGSolve tutorials
 
-1. [The problem and the method: the linear case $p = 2$.](fem/ngsolve/notebooks/p_laplacian/01_problem_and_method.ipynb)
-2. [Newton's method for a fixed $p$.](fem/ngsolve/notebooks/p_laplacian/02_newton_fixed_p.ipynb)
-3. [Continuation in $p$ with a fixed step.](fem/ngsolve/notebooks/p_laplacian/03_fixed_step_continuation.ipynb)
-4. [Continuation in $p$ with step reduction after a failure.](fem/ngsolve/notebooks/p_laplacian/04_step_reduction_continuation.ipynb)
+1. [The problem and the method: the linear case $`p = 2`$.](fem/ngsolve/notebooks/p_laplacian/01_problem_and_method.ipynb)
+2. [Newton's method for a fixed $`p`$.](fem/ngsolve/notebooks/p_laplacian/02_newton_fixed_p.ipynb)
+3. [Continuation in $`p`$ with a fixed step.](fem/ngsolve/notebooks/p_laplacian/03_fixed_step_continuation.ipynb)
+4. [Continuation in $`p`$ with step reduction after a failure.](fem/ngsolve/notebooks/p_laplacian/04_step_reduction_continuation.ipynb)
 5. [Nested iteration: starting from the solution on the previous mesh.](fem/ngsolve/notebooks/p_laplacian/05_nested_iteration.ipynb)
 6. [The combined strategy.](fem/ngsolve/notebooks/p_laplacian/06_combined_strategy.ipynb)
 7. [Comparison of the strategies.](fem/ngsolve/notebooks/p_laplacian/07_strategy_comparison.ipynb)
@@ -73,8 +73,8 @@ python scripts/article/case2_singular.py    # Case 2: singular source
 
 | Result of the article | Script | Stored data | Output |
 | --- | --- | --- | --- |
-| Case 1: smooth solutions in 2D and 3D, $p = 1.5$ and $3$, uniform refinement | [`case1_smooth.py`](fem/ngsolve/scripts/article/case1_smooth.py) | [`case1_smooth.json`](fem/ngsolve/data/article/case1_smooth.json) | [`figures/article/`](fem/ngsolve/figures/article) |
-| Case 2: singular source, $p = 1.5$, uniform refinement, pre-adapted initial mesh and adaptive refinement | [`case2_singular.py`](fem/ngsolve/scripts/article/case2_singular.py) | [`case2_singular.json`](fem/ngsolve/data/article/case2_singular.json) | [`figures/article/`](fem/ngsolve/figures/article) |
+| Case 1: smooth solutions in 2D and 3D, $`p = 1.5`$ and $`3`$, uniform refinement | [`case1_smooth.py`](fem/ngsolve/scripts/article/case1_smooth.py) | [`case1_smooth.json`](fem/ngsolve/data/article/case1_smooth.json) | [`figures/article/`](fem/ngsolve/figures/article) |
+| Case 2: singular source, $`p = 1.5`$, uniform refinement, pre-adapted initial mesh and adaptive refinement | [`case2_singular.py`](fem/ngsolve/scripts/article/case2_singular.py) | [`case2_singular.json`](fem/ngsolve/data/article/case2_singular.json) | [`figures/article/`](fem/ngsolve/figures/article) |
 
 The figures keep the file names used in the article, and the tables of Newton iterations are written to `table1.txt` and `table2.txt`. The stored data were computed with the workflow [`article.yml`](.github/workflows/article.yml) on GitHub Actions. The settings of the computations and a few remarks on them are in [`fem/ngsolve/scripts/article/README.md`](fem/ngsolve/scripts/article/README.md).
 

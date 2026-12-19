@@ -42,9 +42,9 @@ The package `minres_ngsolve` has two layers. The problem layer describes one PDE
 | Module | Layer | Content |
 | --- | --- | --- |
 | `problem.py` | problem | `Problem`, the interface that a new PDE implements |
-| `problems/` | problem | Concrete problems: the $p$-Laplacian and the test cases of the article |
+| `problems/` | problem | Concrete problems: the $`p`$-Laplacian and the test cases of the article |
 | `norms.py` | problem | `GradientNorm`, the norm of the test space with its duality map, and the error estimator |
-| `formulations.py` | algorithm | The discrete spaces (Formulation 1: continuous $\mathbb{P}_1$ trial space, Crouzeix–Raviart test space) |
+| `formulations.py` | algorithm | The discrete spaces (Formulation 1: continuous $`\mathbb{P}_1`$ trial space, Crouzeix–Raviart test space) |
 | `system.py` | algorithm | `MinResSystem`, the residual and the Jacobian of the mixed system |
 | `newton.py` | algorithm | Damped Newton's method with a backtracking line search |
 | `strategies.py` | algorithm | How Newton is started on each mesh: `Direct`, `Continuation`, `NestedIteration`, `combined_strategy` |
@@ -54,7 +54,7 @@ The package `minres_ngsolve` has two layers. The problem layer describes one PDE
 | `solver.py` | algorithm | `solve`, the loop over meshes, and `Results` |
 | `reporting.py` | — | Tables, convergence rates and figures used by the notebooks |
 
-Solving Problem 1 of the article with $p = 1.5$ on four uniformly refined meshes:
+Solving Problem 1 of the article with $`p = 1.5`$ on four uniformly refined meshes:
 
 ```python
 from minres_ngsolve import solve, problems
@@ -69,11 +69,11 @@ mesh 2: 289 dofs, 8 Newton iterations (direct), estimator 1.5785e-02 error 1.904
 mesh 3: 1089 dofs, 8 Newton iterations (direct), estimator 7.9073e-03 error 9.5171e-03
 ```
 
-On the first mesh the default strategy follows $p$ from 2 to 1.5; on the next meshes it starts Newton from the solution on the previous mesh. Other strategies and adaptive refinement are chosen with the arguments `strategy` and `refinement` of `solve`.
+On the first mesh the default strategy follows $`p`$ from 2 to 1.5; on the next meshes it starts Newton from the solution on the previous mesh. Other strategies and adaptive refinement are chosen with the arguments `strategy` and `refinement` of `solve`.
 
 ### A new problem
 
-A new PDE only needs a subclass of `Problem` with its operator, the derivative of the operator, the source, the norms and the initial mesh. For instance, the semilinear problem $-\Delta u + u^3 = f$ with a Hilbert test space:
+A new PDE only needs a subclass of `Problem` with its operator, the derivative of the operator, the source, the norms and the initial mesh. For instance, the semilinear problem $`-\Delta u + u^3 = f`$ with a Hilbert test space:
 
 ```python
 import math
@@ -111,7 +111,7 @@ class Semilinear(Problem):
 results = solve(Semilinear(), max_meshes=4)
 ```
 
-This problem has no continuation parameter, so on the first mesh Newton starts from the function that is zero in the interior and equal to the boundary values on the boundary, and on the next meshes from the previous solution. Nonzero boundary values are given by `dirichlet_data`, a parameter such as the exponent of the $p$-Laplacian goes into `parameters`, and a parameter along which the problem becomes easy (for instance linear) goes into `continuation`. The test norm may be a Banach norm, such as `GradientNorm(exponent=3)`; the duality map is then nonlinear, and the solver handles it in the same way.
+This problem has no continuation parameter, so on the first mesh Newton starts from the function that is zero in the interior and equal to the boundary values on the boundary, and on the next meshes from the previous solution. Nonzero boundary values are given by `dirichlet_data`, a parameter such as the exponent of the $`p`$-Laplacian goes into `parameters`, and a parameter along which the problem becomes easy (for instance linear) goes into `continuation`. The test norm may be a Banach norm, such as `GradientNorm(exponent=3)`; the duality map is then nonlinear, and the solver handles it in the same way.
 
 ## Tests
 
@@ -122,9 +122,9 @@ pytest
 | File | What it checks |
 | --- | --- |
 | `tests/test_environment.py` | NGSolve works: a Poisson problem converges at the expected rate |
-| `tests/test_regression.py` | The solver reproduces the results of the code used for the article, stored in [`benchmarks/p_laplacian/`](../../benchmarks/p_laplacian): same number of degrees of freedom and Newton iterations on every mesh, and the same errors and estimators up to a relative tolerance of $10^{-8}$ |
+| `tests/test_regression.py` | The solver reproduces the results of the code used for the article, stored in [`benchmarks/p_laplacian/`](../../benchmarks/p_laplacian): same number of degrees of freedom and Newton iterations on every mesh, and the same errors and estimators up to a relative tolerance of $`10^{-8}`$ |
 | `tests/test_article.py` | The numbers reported in the article for the pre-adapted mesh, the problem in three dimensions and adaptive refinement, with the combined strategy of the article scripts |
 | `tests/test_strategies.py` | Properties of the strategies: the linear case needs no Newton iteration, the continuation ends exactly at the target value, the fallback restarts the continuation |
-| `tests/test_general_problems.py` | Problems other than the $p$-Laplacian: a semilinear problem with a Hilbert test space, and the Poisson problem with a Banach test space |
+| `tests/test_general_problems.py` | Problems other than the $`p`$-Laplacian: a semilinear problem with a Hilbert test space, and the Poisson problem with a Banach test space |
 
 The whole suite takes about one minute.

@@ -35,9 +35,9 @@ The package `minres_fenicsx` has the same two layers as `minres_ngsolve`. The pr
 | Module | Layer | Content |
 | --- | --- | --- |
 | `problem.py` | problem | `Problem`, the interface that a new PDE implements, and `ParameterConstants`, the parameters as UFL constants |
-| `problems/` | problem | Concrete problems: the $p$-Laplacian and the test cases of the article |
+| `problems/` | problem | Concrete problems: the $`p`$-Laplacian and the test cases of the article |
 | `norms.py` | problem | `GradientNorm`, the norm of the test space with its duality map, and the error estimator |
-| `formulations.py` | algorithm | The discrete spaces (Formulation 1: continuous $\mathbb{P}_1$ trial space, Crouzeix–Raviart test space) |
+| `formulations.py` | algorithm | The discrete spaces (Formulation 1: continuous $`\mathbb{P}_1`$ trial space, Crouzeix–Raviart test space) |
 | `system.py` | algorithm | `MinResSystem`, the residual and the Jacobian of the mixed system |
 | `newton.py` | algorithm | Damped Newton's method with a backtracking line search |
 | `strategies.py` | algorithm | How Newton is started on each mesh: `Direct`, `Continuation`, `NestedIteration`, `combined_strategy` |
@@ -47,7 +47,7 @@ The package `minres_fenicsx` has the same two layers as `minres_ngsolve`. The pr
 | `solver.py` | algorithm | `solve`, the loop over meshes, and `Results` |
 | `reporting.py` | — | Tables, convergence rates and figures used by the notebooks |
 
-Solving Problem 1 of the article with $p = 1.5$ on four uniformly refined meshes:
+Solving Problem 1 of the article with $`p = 1.5`$ on four uniformly refined meshes:
 
 ```python
 from minres_fenicsx import solve, problems
@@ -55,7 +55,7 @@ from minres_fenicsx import solve, problems
 results = solve(problems.liu_yan_smooth(p=1.5), max_meshes=4, verbose=True)
 ```
 
-The forms are written in UFL, and the parameters of the problem, such as $p$, enter them as `dolfinx.fem.Constant` objects. Hence the forms are compiled once per mesh, and a continuation in $p$ only changes the value of a constant.
+The forms are written in UFL, and the parameters of the problem, such as $`p`$, enter them as `dolfinx.fem.Constant` objects. Hence the forms are compiled once per mesh, and a continuation in $`p`$ only changes the value of a constant.
 
 ## Differences with the NGSolve implementation
 
@@ -63,13 +63,13 @@ The two versions follow the same theory and the same algorithms, with the same p
 
 | Step | NGSolve | FEniCSx |
 | --- | --- | --- |
-| Boundary values $g_h$ | `Set`, default: at each boundary vertex, the average of the local $L^2$-projections of $g$ on the adjacent boundary edges | `interpolate`, default: the value of $g$ at each boundary vertex |
-| Quadrature | default: a rule of degree 2 for elements of degree 1 | default: a rule whose degree is estimated from the integrand (7 for the load $(f, v_h)$) |
-| Direct solver | `Inverse`, default (UMFPACK) | UMFPACK through PETSc, **imposed**: the default LU factorization of PETSc stops when a pivot is smaller than $2.2\cdot 10^{-14}$ in absolute value |
-| Copy of $r_h$ before a refinement (nested iteration) | `Set`, default: at each vertex, the average of the values of $r_h$ on the adjacent elements | the same average, **imposed** (`transfer.py`): `interpolate` keeps the value on one element, a worse initial guess |
+| Boundary values $`g_h`$ | `Set`, default: at each boundary vertex, the average of the local $`L^2`$-projections of $`g`$ on the adjacent boundary edges | `interpolate`, default: the value of $`g`$ at each boundary vertex |
+| Quadrature | default: a rule of degree 2 for elements of degree 1 | default: a rule whose degree is estimated from the integrand (7 for the load $`(f, v_h)`$) |
+| Direct solver | `Inverse`, default (UMFPACK) | UMFPACK through PETSc, **imposed**: the default LU factorization of PETSc stops when a pivot is smaller than $`2.2\cdot 10^{-14}`$ in absolute value |
+| Copy of $`r_h`$ before a refinement (nested iteration) | `Set`, default: at each vertex, the average of the values of $`r_h`$ on the adjacent elements | the same average, **imposed** (`transfer.py`): `interpolate` keeps the value on one element, a worse initial guess |
 | Refinement of marked elements (adaptivity) | `Refine`, default: bisection | `refine`, default: Plaza's algorithm |
 | Error and estimator | interpolant of degree 8 and rule of degree 10, **imposed** | the same, **imposed** |
 
 The uniform refinements of both libraries produce the same meshes. The boundary values and the quadrature change the discrete problem slightly, and with it the numbers of Newton iterations. The appendix [`A_library_comparison.ipynb`](notebooks/p_laplacian/A_library_comparison.ipynb) shows the failure of each default that is replaced, its cause and the effect of the imposed setting, and compares the stored results of both versions run by run.
 
-The tests in `tests/test_ngsolve_choices.py` replace the boundary values and the quadrature of the load by those of NGSolve (`tests/conftest.py`) and compare the results with `benchmarks/p_laplacian/formulation1_reference.json`, computed with NGSolve. In the 22 runs with uniform refinement (continuation, the combined strategy with and without homotopy, the exact Jacobian, the componentwise norm and $p$ from 1.1 to 6), the numbers of degrees of freedom and of Newton iterations are equal on every mesh, and the estimators agree to $3\cdot 10^{-14}$ or better. The errors agree to $2\cdot 10^{-3}$ or better. This remaining difference comes from the computation of the error, since the two libraries interpolate the exact solution into polynomials of degree 8 in different ways and use different quadrature rules of degree 10. With adaptive refinement, the first five meshes have the same numbers of degrees of freedom in both versions; later meshes separate, because the two libraries refine the marked elements in different ways.
+The tests in `tests/test_ngsolve_choices.py` replace the boundary values and the quadrature of the load by those of NGSolve (`tests/conftest.py`) and compare the results with `benchmarks/p_laplacian/formulation1_reference.json`, computed with NGSolve. In the 22 runs with uniform refinement (continuation, the combined strategy with and without homotopy, the exact Jacobian, the componentwise norm and $`p`$ from 1.1 to 6), the numbers of degrees of freedom and of Newton iterations are equal on every mesh, and the estimators agree to $`3\cdot 10^{-14}`$ or better. The errors agree to $`2\cdot 10^{-3}`$ or better. This remaining difference comes from the computation of the error, since the two libraries interpolate the exact solution into polynomials of degree 8 in different ways and use different quadrature rules of degree 10. With adaptive refinement, the first five meshes have the same numbers of degrees of freedom in both versions; later meshes separate, because the two libraries refine the marked elements in different ways.
